@@ -171,7 +171,7 @@ public class loginRegistrationSystem extends javax.swing.JFrame {
         }
         else if (email.getText().isEmpty())
         {
-            JOptionPane.showMessageDialog(null, "Enter your phone number");
+            JOptionPane.showMessageDialog(null, "Enter your email");
         }
         else if (userName.getText().isEmpty())
         {    
@@ -179,7 +179,7 @@ public class loginRegistrationSystem extends javax.swing.JFrame {
         }
         else if (password.getText().isEmpty())
         {
-            JOptionPane.showMessageDialog(null, "Enter your Email");
+            JOptionPane.showMessageDialog(null, "Enter your new password");
         }
        else
             

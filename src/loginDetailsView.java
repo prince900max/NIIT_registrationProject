@@ -2,7 +2,6 @@
 import java.sql.SQLException;
 import java.awt.HeadlessException;
 import javax.swing.JOptionPane;
-import java.sql.Statement;
 import java.sql.DriverManager;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -83,6 +82,11 @@ Connection con = null;
         jLabel8.setText("Enter UserName");
 
         JprofileField.setFont(new java.awt.Font("Segoe UI Black", 1, 18)); // NOI18N
+        JprofileField.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                JprofileFieldActionPerformed(evt);
+            }
+        });
 
         jButton1.setFont(new java.awt.Font("Segoe UI Black", 1, 18)); // NOI18N
         jButton1.setText("CHECK DETAILS");
@@ -237,6 +241,10 @@ Connection con = null;
 }
 
     }//GEN-LAST:event_jButton1ActionPerformed
+
+    private void JprofileFieldActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JprofileFieldActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_JprofileFieldActionPerformed
 
     /**
      * @param args the command line arguments
